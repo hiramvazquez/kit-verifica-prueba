@@ -1,1 +1,1 @@
-fun a() = 1
+fun a() { println("hola") }
